@@ -1,0 +1,11 @@
+__pycache__
+debug
+monitor_previews
+screenshots
+test_screenshot.png
+roi_debug.png
+*.log
+.env
+build
+dist
+*.spec
